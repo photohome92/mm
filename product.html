@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Product</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+    <div class="top-inner">
+        <div class="logo-center">
+            <h1>Photohome</h1>
+        </div>
+
+        <button class="cart-btn" onclick="location.href='cart.html'">🛒 Cart</button>
+    </div>
+</div>
+
+<!-- PRODUCT PAGE -->
+<div class="product-page">
+
+    <div class="product-box">
+
+        <!-- IMAGE -->
+        <div class="image-box">
+
+            <button class="nav left" onclick="prevImg()">‹</button>
+
+            <img id="mainImg">
+
+            <button class="nav right" onclick="nextImg()">›</button>
+
+        </div>
+
+        <!-- DETAILS -->
+        <div class="details-box">
+
+            <h2 id="name"></h2>
+            <p id="desc"></p>
+
+            <h2 id="price"></h2>
+
+            <button class="add-cart-btn" onclick="addToCart()">
+                🛒 Add To Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

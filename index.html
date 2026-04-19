@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Photohome 92</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+    <div class="top-inner">
+
+        <button class="cart-btn" onclick="location.href='cart.html'">🛒 Cart</button>
+
+        <div class="logo-center">
+            <h1>Photohome</h1>
+            <p class="contact-line">📞 03338181082</p>
+            <p class="contact-line">📧 photohome92@gmail.com</p>
+            <p>Premium Custom Products</p>
+        </div>
+
+        <div class="phone">📞 03338181082</div>
+
+    </div>
+</div>
+
+<!-- PRODUCTS -->
+<div class="products">
+
+    <!-- FRAME -->
+    <div class="card">
+        <img src="images/frames1.jpg">
+
+        <div class="card-actions">
+            <button onclick="openProduct('frames')">👁 View</button>
+            <button onclick="addToCart('Frames',1599)">🛒 Add</button>
+        </div>
+
+        <div class="info">
+            <h3>Frames</h3>
+            <p class="price">Rs 1599</p>
+        </div>
+    </div>
+
+    <!-- MIRROR FRAMES -->
+    <div class="card">
+        <img src="images/mirrorframes1.jpg">
+
+        <div class="card-actions">
+            <button onclick="openProduct('mirrorframes')">👁 View</button>
+            <button onclick="addToCart('Mirror Frames',2000)">🛒 Add</button>
+        </div>
+
+        <div class="info">
+            <h3>Mirror Frames</h3>
+            <p class="price">Rs 2000</p>
+        </div>
+    </div>
+
+    <!-- WHITE MUG -->
+    <div class="card">
+        <img src="images/whitemug1.jpg">
+
+        <div class="card-actions">
+            <button onclick="openProduct('whitemug')">👁 View</button>
+            <button onclick="addToCart('White Mug',799)">🛒 Add</button>
+        </div>
+
+        <div class="info">
+            <h3>White Mug</h3>
+            <p class="price">Rs 799</p>
+        </div>
+    </div>
+
+    <!-- COLOUR MUG -->
+    <div class="card">
+        <img src="images/colourmug1.jpg">
+
+        <div class="card-actions">
+            <button onclick="openProduct('colourmug')">👁 View</button>
+            <button onclick="addToCart('Colour Mug',1099)">🛒 Add</button>
+        </div>
+
+        <div class="info">
+            <h3>Colour Mug</h3>
+            <p class="price">Rs 1099</p>
+        </div>
+    </div>
+
+    <!-- HEART MUG -->
+    <div class="card">
+        <img src="images/heartmug1.jpg">
+
+        <div class="card-actions">
+            <button onclick="openProduct('heartmug')">👁 View</button>
+            <button onclick="addToCart('Heart Mug',1199)">🛒 Add</button>
+        </div>
+
+        <div class="info">
+            <h3>Heart Mug</h3>
+            <p class="price">Rs 1199</p>
+        </div>
+    </div>
+
+    <!-- MAGIC MUG -->
+    <div class="card">
+        <img src="images/magicmug1.jpg">
+
+        <div class="card-actions">
+            <button onclick="openProduct('magicmug')">👁 View</button>
+            <button onclick="addToCart('Magic Mug',1199)">🛒 Add</button>
+        </div>
+
+        <div class="info">
+            <h3>Magic Mug</h3>
+            <p class="price">Rs 1199</p>
+        </div>
+    </div>
+
+    <!-- SHIRTS -->
+    <div class="card">
+        <img src="images/shirtwhite1.jpg">
+
+        <div class="card-actions">
+            <button onclick="openProduct('shirtwhite')">👁 View</button>
+            <button onclick="addToCart('White Shirt',799)">🛒 Add</button>
+        </div>
+
+        <div class="info">
+            <h3>White Shirt</h3>
+            <p class="price">Rs 799</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/shirtcolour1.jpg">
+
+        <div class="card-actions">
+            <button onclick="openProduct('shirtcolour')">👁 View</button>
+            <button onclick="addToCart('Colour Shirt',1499)">🛒 Add</button>
+        </div>
+
+        <div class="info">
+            <h3>Colour Shirt</h3>
+            <p class="price">Rs 1499</p>
+        </div>
+    </div>
+
+    <!-- REST PRODUCTS (same pattern) -->
+    <div class="card">
+        <img src="images/wallet1.jpg">
+        <div class="card-actions">
+            <button onclick="openProduct('wallet')">👁 View</button>
+            <button onclick="addToCart('Wallet',1299)">🛒 Add</button>
+        </div>
+        <div class="info">
+            <h3>Wallet</h3>
+            <p class="price">Rs 1299</p>
+        </div>
+    </div>
+
+</div>
+
+<footer>Photohome 92 © 2026</footer>
+
+<script>
+function openProduct(id){
+    localStorage.setItem("product",id);
+    location.href="product.html";
+}
+
+let cart = [];
+
+function addToCart(name,price){
+    cart.push({name,price});
+    alert(name + " added to cart 🛒");
+    localStorage.setItem("cart", JSON.stringify(cart));
+}
+</script>
+
+</body>
+</html>
